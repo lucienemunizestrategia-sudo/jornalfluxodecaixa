@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Jornal Fluxo de Caixa - Prospera Rio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --azul-principal: #092040;
+      --azul-secundaria: #00B7D7;
+      --amarelo-acento: #ECC203;
+      --cinza-neutro: #EFF1F3;
+      --azul-escuro: #021738;
+      --branco: #FFFFFF;
+    }
+
+    body{
+      background-color: var(--azul-principal);
+      font-family: 'Open Sans', sans-serif;
+      margin: 0;
+      padding: 0;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .page {
+        background-color: var(--branco);
+        margin: 10px auto;
+        padding: 20px;
+        width: 90%;
+        max-width: 600px;
+        min-height: auto;
+        box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    }
+
+    @media (min-width: 768px) {
+        .page {
+            width: 21cm;
+            min-height: 29.7cm;
+            padding: 40px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+    }
+
+    .header {
+        background-color: var(--azul-principal);
+        color: var(--branco);
+        padding: 20px;
+        text-align: center;
+        border-radius: 10px 10px 0 0;
+    }
+
+    .logo-container {
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    .logo {
+        max-width: 200px;
+        height: auto;
+        margin-bottom: 10px;
+    }
+
+    .location-text {
+        font-family: 'Montserrat', sans-serif;
+        font-size: 20pt;
+        font-weight: 700;
+        color: var(--amarelo-acento);
+        margin-top: 10px;
+    }
+
+    .section {
+        margin-top: 30px;
+    }
+
+    .section-title {
+        font-family: 'Montserrat', sans-serif;
+        font-size: 32pt;
+        font-weight: 700;
+        color: var(--azul-principal);
+        border-bottom: 3px solid var(--azul-secundaria);
+        padding-bottom: 10px;
+        margin-bottom: 20px;
+        text-align: center;
+    }
+
+    .content p {
+        font-family: 'Open Sans', sans-serif;
+        font-size: 20pt;
+        color: var(--azul-escuro);
+        line-height: 1.6;
+        margin-bottom: 20px;
+        text-align: justify;
+    }
+
+    .content .highlight {
+        font-weight: 700;
+        color: var(--azul-secundaria);
+    }
+
+    .quote-box {
+        background-color: var(--cinza-neutro);
+        border-left: 5px solid var(--amarelo-acento);
+        padding: 20px;
+        margin: 30px 0;
+    }
+
+    .quote-box p {
+        font-family: 'Montserrat', sans-serif;
+        font-size: 24pt;
+        font-style: italic;
+        color: var(--azul-principal);
+        margin: 0;
+    }
+
+    .tutorial-box {
+        background-color: var(--amarelo-acento);
+        color: var(--azul-escuro);
+        padding: 30px;
+        text-align: center;
+        border-radius: 10px;
+        margin-top: 40px;
+        margin-bottom: 30px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        text-decoration: none;
+        display: block;
+    }
+
+    .tutorial-box:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        background-color: #d4a803;
+    }
+
+    .tutorial-box h3 {
+        font-family: 'Montserrat', sans-serif;
+        font-size: 28pt;
+        font-weight: 700;
+        margin: 0 0 15px;
+    }
+
+    .tutorial-box p {
+        font-family: 'Open Sans', sans-serif;
+        font-size: 20pt;
+        margin: 5px 0;
+        line-height: 1.4;
+    }
+
+    .tutorial-box .link-text {
+        font-size: 16pt;
+        font-weight: 600;
+        margin-top: 15px;
+        color: var(--azul-escuro);
+        text-decoration: underline;
+    }
+
+    .footer {
+        text-align: center;
+        margin-top: 30px;
+        padding-top: 20px;
+        border-top: 1px solid var(--cinza-neutro);
+    }
+
+    .footer p {
+        font-family: 'Montserrat', sans-serif;
+        font-size: 16pt;
+        color: var(--azul-principal);
+        font-weight: 700;
+    }
+
+    .footer .sub-footer {
+        font-family: 'Open Sans', sans-serif;
+        font-size: 14pt;
+        color: var(--azul-secundaria);
+    }
+
+    .benefits-list {
+        background-color: var(--cinza-neutro);
+        padding: 25px;
+        border-radius: 10px;
+        margin: 20px 0;
+    }
+
+    .benefits-list h4 {
+        font-family: 'Montserrat', sans-serif;
+        font-size: 22pt;
+        font-weight: 600;
+        color: var(--azul-principal);
+        margin-bottom: 15px;
+        text-align: center;
+    }
+
+    .benefits-list ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+
+    .benefits-list li {
+        font-family: 'Open Sans', sans-serif;
+        font-size: 18pt;
+        color: var(--azul-escuro);
+        margin-bottom: 10px;
+        padding-left: 25px;
+        position: relative;
+        line-height: 1.4;
+    }
+
+    .benefits-list li:before {
+        content: "✓";
+        position: absolute;
+        left: 0;
+        color: var(--azul-secundaria);
+        font-weight: bold;
+        font-size: 20pt;
+    }
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <div class="header">
+      <div class="logo-container">
+        <img id="logoTopo" class="logo" src="https://lh3.googleusercontent.com/d/1x5sNkC9vd7CI78y0xdkWvgoadxPEMcIf=w800" alt="Prospera Rio — Logomarca" />
+        <div class="location-text">MARÉ · JACAREZINHO</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2 class="section-title">Fluxo de Caixa: Sua Bússola Financeira</h2>
+      <div class="content">
+        <p>Empreendedora, empreendedor: você já se perguntou por que tem movimento no negócio, mas o dinheiro parece sumir? A resposta está no <span class="highlight">controle do fluxo de caixa</span>.</p>
+        
+        <p>Fluxo de caixa é simples: é saber <span class="highlight">quanto entra, quanto sai e quando</span>. É a diferença entre dormir tranquilo sabendo que tem dinheiro para as contas ou viver no sufoco, sem entender para onde foi o lucro.</p>
+        
+        <div class="quote-box">
+          <p>"Não é quanto você fatura, é quanto <span class="highlight">sobra no caixa</span> que define o sucesso."</p>
+        </div>
+
+        <div class="benefits-list">
+          <h4>Com fluxo de caixa organizado, você:</h4>
+          <ul>
+            <li>Sabe exatamente quanto pode investir em estoque</li>
+            <li>Planeja as compras sem comprometer o pagamento das contas</li>
+            <li>Identifica os melhores dias para promoções</li>
+            <li>Evita ficar no vermelho por surpresa</li>
+            <li>Toma decisões baseadas em números reais</li>
+          </ul>
+        </div>
+
+        <p>Na Maré e no Jacarezinho, criamos um sistema gratuito, fácil de usar, que funciona no seu celular. É só instalar e começar a organizar sua vida financeira hoje mesmo.</p>
+      </div>
+    </div>
+
+    <a href="https://casaprosperamare.github.io/tutorialinstalacaofluxodecaixa/" target="_blank" class="tutorial-box">
+      <h3>Tutorial Gratuito: Instalação Completa</h3>
+      <p><strong>Aprenda passo a passo</strong> como instalar e usar</p>
+      <p>Sistema criado especialmente para empreendedores da comunidade</p>
+      <p class="link-text">Clique aqui para acessar o tutorial</p>
+    </a>
+
+    <div class="section">
+      <div class="content">
+        <p style="text-align: center; font-size: 18pt; color: var(--azul-secundaria); font-style: italic;">
+          "Sua prosperidade começa com organização. Sua organização começa agora."
+        </p>
+      </div>
+    </div>
+
+    <div class="footer">
+        <p>Prospera Rio</p>
+        <p class="sub-footer">Formação prática • Gestão que dá resultado</p>
+    </div>
+  </div>
+
+  <script>
+    // Adiciona efeito de clique no tutorial box
+    document.querySelector('.tutorial-box').addEventListener('click', function(e) {
+      // O link já está funcionando, este script é só para feedback visual
+      this.style.transform = 'scale(0.98)';
+      setTimeout(() => {
+        this.style.transform = 'translateY(-2px)';
+      }, 100);
+    });
+  </script>
+</body>
+</html>
